@@ -21,9 +21,9 @@ function ProjectDetail() {
     }
   }
 
-  useEffect(() => {
+useEffect(() => {
     fetchTasks()
-  }, [])
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
   const createTask = async () => {
     try {

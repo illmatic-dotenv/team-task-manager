@@ -27,7 +27,7 @@ function Dashboard() {
   useEffect(() => {
     if (!token) navigate('/')
     fetchProjects()
-  }, [])
+  }, [token]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const createProject = async () => {
     try {
