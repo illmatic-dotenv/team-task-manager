@@ -14,7 +14,7 @@ function Dashboard() {
 
   const fetchProjects = async () => {
     try {
-      const res = await axios.get('http://localhost:5000/api/projects', {
+      const res = await axios.get('https://team-task-manager-production-4488.up.railway.app/api/projects', {
         headers: { authorization: token }
       })
       setProjects(res.data)
@@ -31,7 +31,7 @@ function Dashboard() {
 
   const createProject = async () => {
     try {
-      await axios.post('http://localhost:5000/api/projects',
+      await axios.post('https://team-task-manager-production-4488.up.railway.app/api/projects',
         { name, description },
         { headers: { authorization: token } }
       )

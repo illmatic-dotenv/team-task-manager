@@ -12,7 +12,7 @@ function ProjectDetail() {
 
   const fetchTasks = async () => {
     try {
-      const res = await axios.get(`http://localhost:5000/api/tasks/${id}`, {
+      const res = await axios.get(`https://team-task-manager-production-4488.up.railway.app/api/tasks/${id}`, {
         headers: { authorization: token }
       })
       setTasks(res.data)
@@ -27,7 +27,7 @@ function ProjectDetail() {
 
   const createTask = async () => {
     try {
-      await axios.post('http://localhost:5000/api/tasks',
+      await axios.post('https://team-task-manager-production-4488.up.railway.app/api/tasks',
         { ...form, project_id: id },
         { headers: { authorization: token } }
       )
@@ -40,7 +40,7 @@ function ProjectDetail() {
 
   const updateStatus = async (taskId, status) => {
     try {
-      await axios.patch(`http://localhost:5000/api/tasks/${taskId}/status`,
+      await axios.patch(`https://team-task-manager-production-4488.up.railway.app/api/tasks/${taskId}/status`,
         { status },
         { headers: { authorization: token } }
       )
